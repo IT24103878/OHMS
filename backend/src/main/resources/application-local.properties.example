@@ -1,0 +1,42 @@
+# ================================================================
+#   application-local.properties
+#
+#   HOW TO USE:
+#   1. Copy this file:
+#         cp application-local.properties.example application-local.properties
+#   2. Fill in every value marked  <-- REPLACE THIS
+#   3. This file is git-ignored — never commit it.
+#
+#   WARNING: Regenerate your Supabase keys if you have ever shared
+#   them publicly. Go to:
+#   Supabase Dashboard → Project Settings → API → Regenerate JWT Secret
+# ================================================================
+
+
+# ----------------------------------------------------------------
+# NEON POSTGRESQL — Secrets
+# ----------------------------------------------------------------
+DB_URL=jdbc:postgresql://ep-orange-forest-a1qmoduz-pooler.ap-southeast-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require
+DB_USERNAME=neondb_owner
+DB_PASSWORD=<YOUR_NEON_DB_PASSWORD_HERE>
+
+
+# ----------------------------------------------------------------
+# SUPABASE — Secrets
+#
+#   Find all three values at:
+#   Supabase Dashboard → Project Settings → API
+#
+#   ANON KEY      → "Project API keys" → anon / public
+#   SERVICE KEY   → "Project API keys" → service_role  (KEEP SECRET)
+#   JWT SECRET    → "JWT Settings" → JWT Secret
+# ----------------------------------------------------------------
+SUPABASE_ANON_KEY=<YOUR_SUPABASE_ANON_KEY_HERE>
+SUPABASE_SERVICE_ROLE_KEY=<YOUR_SUPABASE_SERVICE_ROLE_KEY_HERE>
+SUPABASE_JWT_SECRET=<YOUR_SUPABASE_JWT_SECRET_HERE>
+
+
+# ----------------------------------------------------------------
+# CORS — allowed frontend origin(s) during local development
+# ----------------------------------------------------------------
+CORS_ALLOWED_ORIGINS=http://localhost:5173,http://localhost:3000

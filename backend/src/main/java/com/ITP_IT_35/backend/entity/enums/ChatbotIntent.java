@@ -1,0 +1,17 @@
+package com.ITP_IT_35.backend.entity.enums;
+
+public enum ChatbotIntent {
+    UNKNOWN,
+    GREETING,
+    BOOK_APPOINTMENT,
+    CANCEL_APPOINTMENT,
+    CHECK_APPOINTMENT,
+    FIND_DOCTOR,
+    FIND_SESSION,
+    CHECK_QUEUE,
+    SYMPTOM_CHECK,
+    MEDICATION_INFO,
+    PHARMACY_INFO,
+    GENERAL_INFO,
+    FAREWELL
+}
